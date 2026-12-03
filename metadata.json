@@ -1,0 +1,8 @@
+{
+  "name": "LogoMock & Gen Studio",
+  "description": "A high-end studio for uploading logos, generating product mockups, and performing AI-powered image editing and high-quality generation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
